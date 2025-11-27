@@ -1,8 +1,8 @@
 import { Menu, X } from "lucide-react";
 import { useState, useEffect } from "react";
 import { ThemeToggle } from "./ThemeToggle";
-import { Button } from "./ui/button";
-import logo from "@/assets/logo.jpg";
+import { MagnetizeButton } from "./ui/magnetize-button";
+import logo from "@/assets/logo.png";
 
 export const Navigation = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -77,14 +77,15 @@ export const Navigation = () => {
         {/* Mobile Menu Button */}
         <div className="flex md:hidden items-center gap-4">
           <ThemeToggle />
-          <Button
+          <MagnetizeButton
             variant="ghost"
             size="icon"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
             aria-label="Toggle menu"
+            particleCount={8}
           >
             {isMobileMenuOpen ? <X /> : <Menu />}
-          </Button>
+          </MagnetizeButton>
         </div>
       </div>
 

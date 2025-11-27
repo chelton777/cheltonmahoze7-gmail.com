@@ -8,50 +8,50 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    /* Bold Creative Theme - Light Mode */
+    /* Light Mode - Blue & Black Theme */
     --background: 0 0% 100%;
-    --foreground: 240 10% 10%;
+    --foreground: 0 0% 0%;
 
     --card: 0 0% 100%;
-    --card-foreground: 240 10% 10%;
+    --card-foreground: 0 0% 0%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 240 10% 10%;
+    --popover-foreground: 0 0% 0%;
 
-    /* Vibrant Purple/Violet Primary */
-    --primary: 262 80% 60%;
+    /* Deep Blue Primary */
+    --primary: 230 60% 50%;
     --primary-foreground: 0 0% 100%;
-    --primary-glow: 262 100% 70%;
+    --primary-glow: 230 60% 60%;
 
-    /* Vibrant Orange Accent */
-    --accent: 25 95% 60%;
+    /* Bright Blue Accent */
+    --accent: 210 100% 55%;
     --accent-foreground: 0 0% 100%;
-    --accent-glow: 25 100% 70%;
+    --accent-glow: 210 100% 65%;
 
-    --secondary: 240 5% 96%;
-    --secondary-foreground: 240 10% 10%;
+    --secondary: 0 0% 95%;
+    --secondary-foreground: 0 0% 0%;
 
-    --muted: 240 5% 96%;
-    --muted-foreground: 240 4% 46%;
+    --muted: 0 0% 95%;
+    --muted-foreground: 0 0% 20%;
 
     --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 240 6% 90%;
-    --input: 240 6% 90%;
-    --ring: 262 80% 60%;
+    --border: 0 0% 90%;
+    --input: 0 0% 90%;
+    --ring: 230 60% 50%;
 
     --radius: 1rem;
 
-    /* Gradients */
-    --gradient-primary: linear-gradient(135deg, hsl(262 80% 60%), hsl(300 80% 65%));
-    --gradient-accent: linear-gradient(135deg, hsl(25 95% 60%), hsl(340 90% 65%));
-    --gradient-hero: linear-gradient(135deg, hsl(262 80% 60%), hsl(300 80% 65%), hsl(25 95% 60%));
+    /* Blue gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(230 60% 50%), hsl(210 100% 55%));
+    --gradient-accent: linear-gradient(135deg, hsl(210 100% 55%), hsl(200 100% 60%));
+    --gradient-hero: linear-gradient(135deg, hsl(230 60% 50%), hsl(210 100% 55%), hsl(200 100% 60%));
     
     /* Shadows */
-    --shadow-glow: 0 0 40px hsl(262 80% 60% / 0.3);
-    --shadow-accent-glow: 0 0 40px hsl(25 95% 60% / 0.3);
-    --shadow-card: 0 10px 30px -10px hsl(240 10% 10% / 0.1);
+    --shadow-glow: 0 0 40px hsl(230 60% 50% / 0.3);
+    --shadow-accent-glow: 0 0 40px hsl(210 100% 55% / 0.3);
+    --shadow-card: 0 10px 30px -10px hsl(0 0% 0% / 0.1);
     
     /* Transitions */
     --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
@@ -59,45 +59,46 @@ All colors MUST be HSL.
   }
 
   .dark {
-    /* Bold Creative Theme - Dark Mode */
-    --background: 240 10% 8%;
+    /* Dark Mode - Green & Dark Gray Theme */
+    --background: 210 15% 12%;
     --foreground: 0 0% 98%;
 
-    --card: 240 8% 12%;
+    --card: 210 15% 15%;
     --card-foreground: 0 0% 98%;
 
-    --popover: 240 8% 12%;
+    --popover: 210 15% 15%;
     --popover-foreground: 0 0% 98%;
 
-    /* Brighter in dark mode */
-    --primary: 262 90% 65%;
+    /* Vibrant Green Primary */
+    --primary: 158 64% 52%;
     --primary-foreground: 0 0% 100%;
-    --primary-glow: 262 100% 75%;
+    --primary-glow: 158 64% 62%;
 
-    --accent: 25 100% 65%;
+    /* Bright Green Accent */
+    --accent: 158 64% 52%;
     --accent-foreground: 0 0% 100%;
-    --accent-glow: 25 100% 75%;
+    --accent-glow: 158 64% 62%;
 
-    --secondary: 240 6% 16%;
+    --secondary: 210 15% 18%;
     --secondary-foreground: 0 0% 98%;
 
-    --muted: 240 6% 16%;
-    --muted-foreground: 240 5% 64%;
+    --muted: 210 15% 18%;
+    --muted-foreground: 210 10% 65%;
 
     --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 240 6% 20%;
-    --input: 240 6% 20%;
-    --ring: 262 90% 65%;
+    --border: 210 15% 25%;
+    --input: 210 15% 25%;
+    --ring: 158 64% 52%;
 
-    /* Enhanced gradients for dark mode */
-    --gradient-primary: linear-gradient(135deg, hsl(262 90% 65%), hsl(300 85% 70%));
-    --gradient-accent: linear-gradient(135deg, hsl(25 100% 65%), hsl(340 95% 70%));
-    --gradient-hero: linear-gradient(135deg, hsl(262 90% 65%), hsl(300 85% 70%), hsl(25 100% 65%));
+    /* Green gradients for dark mode */
+    --gradient-primary: linear-gradient(135deg, hsl(158 64% 52%), hsl(158 64% 62%));
+    --gradient-accent: linear-gradient(135deg, hsl(158 64% 52%), hsl(158 74% 62%));
+    --gradient-hero: linear-gradient(135deg, hsl(158 64% 52%), hsl(158 74% 62%), hsl(158 84% 72%));
     
-    --shadow-glow: 0 0 60px hsl(262 90% 65% / 0.4);
-    --shadow-accent-glow: 0 0 60px hsl(25 100% 65% / 0.4);
+    --shadow-glow: 0 0 60px hsl(158 64% 52% / 0.4);
+    --shadow-accent-glow: 0 0 60px hsl(158 64% 52% / 0.4);
     --shadow-card: 0 10px 40px -10px hsl(0 0% 0% / 0.5);
   }
 }
@@ -165,6 +166,37 @@ All colors MUST be HSL.
   /* Parallax scroll */
   .parallax {
     transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  /* GPU acceleration for parallax elements */
+  .parallax-element {
+    will-change: transform;
+    transform: translate3d(0, 0, 0);
+    backface-visibility: hidden;
+    perspective: 1000px;
+  }
+
+  /* GPU acceleration for motion elements */
+  .motion-safe {
+    will-change: transform, opacity;
+    transform: translate3d(0, 0, 0);
+  }
+
+  /* Respect user's reduced motion preference */
+  @media (prefers-reduced-motion: reduce) {
+    .parallax-element,
+    .motion-safe {
+      will-change: auto;
+      transform: none !important;
+      animation: none !important;
+      transition: none !important;
+    }
+
+    * {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
   }
 }
 
@@ -261,4 +293,156 @@ All colors MUST be HSL.
   .delay-500 {
     animation-delay: 500ms;
   }
+}
+
+
+/* Parallax Scrolling Styles */
+.parallax {
+  position: relative;
+  width: 100%;
+}
+
+.parallax__header {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.parallax__visuals {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.parallax__layers {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.parallax__layer-img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100vw;
+  min-width: 100%;
+  height: 120vh;
+  object-fit: cover;
+  object-position: center;
+  will-change: transform;
+}
+
+.parallax__layer-title {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+  will-change: transform;
+}
+
+.parallax__title {
+  font-size: clamp(4rem, 10vw, 8rem);
+  font-weight: 900;
+  color: hsl(var(--foreground));
+  text-align: center;
+  line-height: 1;
+  font-family: var(--font-display, sans-serif);
+}
+
+.parallax__fade {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 200px;
+  background: linear-gradient(to bottom, transparent, hsl(var(--background)));
+  pointer-events: none;
+}
+
+.parallax__content {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 2rem;
+  background: hsl(var(--background));
+}
+
+.osmo-icon-svg {
+  max-width: 200px;
+  height: auto;
+  color: hsl(var(--primary));
+}
+
+.osmo-credits {
+  padding: 2rem;
+  text-align: center;
+  background: hsl(var(--background));
+}
+
+.osmo-credits__p {
+  color: hsl(var(--muted-foreground));
+  font-size: 0.875rem;
+}
+
+.osmo-credits__p-a {
+  color: hsl(var(--primary));
+  text-decoration: underline;
+  transition: opacity 0.3s;
+}
+
+.osmo-credits__p-a:hover {
+  opacity: 0.8;
+}
+
+
+/* Carousel Autoplay Progress Animation */
+@keyframes autoplay-progress {
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+/* Marquee Animations */
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(calc(-100% - var(--gap)));
+  }
+}
+
+@keyframes marquee-vertical {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(calc(-100% - var(--gap)));
+  }
+}
+
+.animate-marquee {
+  animation: marquee var(--duration) linear infinite;
+}
+
+.animate-marquee-vertical {
+  animation: marquee-vertical var(--duration) linear infinite;
+}
+
+/* Pattern Text Animation */
+@keyframes shadanim {
+  0% {
+    background-position: 100% -100%;
+  }
+}
+
+.animate-shadanim {
+  animation: shadanim 15s linear infinite;
 }
