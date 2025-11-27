@@ -1,6 +1,8 @@
 import { ArrowDown, Github, Linkedin, Mail } from "lucide-react";
 import { Button } from "./ui/button";
+import { Avatar, AvatarImage, AvatarFallback } from "./ui/avatar";
 import heroImage from "@/assets/hero-bg.jpg";
+import profileAvatar from "@/assets/profile-avatar.jpg";
 
 export const Hero = () => {
   const scrollToProjects = () => {
@@ -29,6 +31,14 @@ export const Hero = () => {
       {/* Content */}
       <div className="container mx-auto px-4 text-center z-10">
         <div className="animate-slide-up">
+          {/* Profile Avatar */}
+          <div className="flex justify-center mb-8">
+            <Avatar className="w-32 h-32 border-4 border-primary glow-primary">
+              <AvatarImage src={profileAvatar} alt="Chelton Mahoze" />
+              <AvatarFallback className="text-4xl font-bold bg-gradient-primary text-white">CM</AvatarFallback>
+            </Avatar>
+          </div>
+          
           <h1 className="text-5xl md:text-7xl lg:text-8xl font-display font-black mb-6">
             <span className="block">Hi, I'm</span>
             <span className="gradient-text">Chelton Mahoze</span>

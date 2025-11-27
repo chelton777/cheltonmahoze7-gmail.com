@@ -2,6 +2,7 @@ import { Menu, X } from "lucide-react";
 import { useState, useEffect } from "react";
 import { ThemeToggle } from "./ThemeToggle";
 import { Button } from "./ui/button";
+import logo from "@/assets/logo.jpg";
 
 export const Navigation = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -43,9 +44,16 @@ export const Navigation = () => {
             e.preventDefault();
             scrollToSection("#home");
           }}
-          className="text-2xl font-display font-bold gradient-text hover:scale-105 transition-transform"
+          className="flex items-center gap-3 group"
         >
-          CM
+          <img 
+            src={logo} 
+            alt="Logo" 
+            className="w-10 h-10 rounded-lg transition-transform group-hover:scale-110 object-cover"
+          />
+          <span className="text-2xl font-display font-bold gradient-text hidden sm:inline">
+            Chelton Mahoze
+          </span>
         </a>
 
         {/* Desktop Navigation */}
